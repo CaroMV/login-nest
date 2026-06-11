@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - login-nest</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="topbar">
+            <h1>Dashboard</h1>
+            <a href="/cerrar_sesion" class="btn-salir">Cerrar sesión</a>
+        </div>
+
+        <div class="card">
+            <h2>Hola, {{ usuario.nombre }} 👋</h2>
+            <p>Has iniciado sesión correctamente.</p>
+            <ul class="datos">
+                <li><strong>Nombre:</strong> {{ usuario.nombre }} {{ usuario.apellido }}</li>
+                <li><strong>Email:</strong> {{ usuario.email }}</li>
+                <li><strong>Miembro desde:</strong> {{ usuario.created_at }}</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
